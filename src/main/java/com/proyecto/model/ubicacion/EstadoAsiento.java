@@ -1,4 +1,8 @@
 package com.proyecto.model.ubicacion;
 
-public class EstadoAsiento {
+public enum EstadoAsiento {
+    DISPONIBLE,
+    RESERVADO,
+    VENDIDO,
+    BLOQUEADA
 }
