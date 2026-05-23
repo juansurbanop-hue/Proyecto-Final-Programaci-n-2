@@ -7,14 +7,34 @@ public class Recinto {
     private String idRecinto;
     private String nombre;
     private String direccion;
-    private List<Zona> zonas = new ArrayList<>();
+    private String ciudad;
+    private List<Zona> conjuntoZones = new ArrayList<>();
 
     public Recinto() {}
 
-    public Recinto(String idRecinto, String nombre, String direccion) {
+    public Recinto(String idRecinto, String nombre, String direccion, String ciudad, List<Zona> conjuntoZones) {
         this.idRecinto = idRecinto;
         this.nombre = nombre;
         this.direccion = direccion;
+        this.ciudad = ciudad;
+        this.conjuntoZones = conjuntoZones;
+    }
+
+    public void crearRecinto() {
+    }
+    public void actualizarRecinto() {
+    }
+    public void eliminarRecinto() {
+    }
+    public void consultarRecinto() {
+    }
+    public void agregarZona(Zona z) {
+        this.conjuntoZones.add(z);
+    }
+    public void eliminarZona(String idZona) {
+        this.conjuntoZones.removeIf(zona -> zona != null && zona.getIdZona() != null && zona.getIdZona().equals(idZona));
+    }
+    public void listarZonas() {
     }
 
     public String getIdRecinto() {
@@ -23,29 +43,28 @@ public class Recinto {
     public void setIdRecinto(String idRecinto) {
         this.idRecinto = idRecinto;
     }
-
     public String getNombre() {
         return nombre;
     }
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
-
     public String getDireccion() {
         return direccion;
     }
     public void setDireccion(String direccion) {
         this.direccion = direccion;
     }
-
-    public List<Zona> getZonas() {
-        return zonas;
+    public String getCiudad() {
+        return ciudad;
     }
-    public void setZonas(List<Zona> zonas) {
-        this.zonas = zonas;
+    public void setCiudad(String ciudad) {
+        this.ciudad = ciudad;
     }
-
-    public void addZona(Zona zona) {
-        this.zonas.add(zona);
+    public List<Zona> getConjuntoZonas() {
+        return conjuntoZones;
+    }
+    public void setConjuntoZonas(List<Zona> conjuntoZonas) {
+        this.conjuntoZones = conjuntoZonas;
     }
 }
