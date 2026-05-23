@@ -4,5 +4,5 @@ public enum EstadoAsiento {
     DISPONIBLE,
     RESERVADO,
     VENDIDO,
-    BLOQUEADA
+    BLOQUEADO
 }

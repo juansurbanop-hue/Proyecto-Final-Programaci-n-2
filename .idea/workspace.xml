@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="">
+    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se agrega la estructura base del paquete model con las entidades principales">
       <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
@@ -103,8 +103,17 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779484997738</updated>
-      <workItem from="1779484999090" duration="4175000" />
+      <workItem from="1779484999090" duration="15343000" />
     </task>
+    <task id="LOCAL-00001" summary="Se agrega la estructura base del paquete model con las entidades principales">
+      <option name="closed" value="true" />
+      <created>1779489657061</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779489657061</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -131,15 +140,8 @@
       </map>
     </option>
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java</url>
-          <line>16</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Se agrega la estructura base del paquete model con las entidades principales" />
+    <option name="LAST_COMMIT_MESSAGE" value="Se agrega la estructura base del paquete model con las entidades principales" />
   </component>
 </project>
