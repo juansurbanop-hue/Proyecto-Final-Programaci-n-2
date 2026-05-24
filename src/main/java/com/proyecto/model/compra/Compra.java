@@ -9,10 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Clase Compra - Representa una compra de entradas para un evento.
- * Implementa el patrón State para gestionar los diferentes estados de una compra.
- */
+
 public class Compra {
     private String idCompra;
     private Usuario usuario;
@@ -43,7 +40,6 @@ public class Compra {
         this.subtotal = total;
     }
 
-    // ============= GETTERS Y SETTERS =============
 
     public String getIdCompra() {
         return idCompra;
@@ -115,7 +111,6 @@ public class Compra {
         return fechaCompra;
     }
 
-    // ============= MÉTODOS DE ENTRADAS =============
 
     public void addEntrada(Entrada entrada) {
         if (entrada != null && !entradas.contains(entrada)) {
@@ -134,7 +129,6 @@ public class Compra {
         return entradas.size();
     }
 
-    // ============= CÁLCULOS =============
 
     private void recalcularTotal() {
         if (entradas.isEmpty()) {
