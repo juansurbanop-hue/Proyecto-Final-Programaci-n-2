@@ -27,6 +27,7 @@ public class DashboardUsuarioView {
     public void mostrar() {
         BorderPane rootLayout = new BorderPane();
 
+        // --- BARRA LATERAL ---
         VBox sidebar = new VBox(25);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + COLOR_BARRA_LATERAL + ";");
@@ -47,6 +48,9 @@ public class DashboardUsuarioView {
         btnTickets.setStyle("-fx-background-color: transparent; -fx-text-fill: " + LoginView.COLOR_TEXTO_SECUNDARIO + "; -fx-cursor: hand;");
         btnTickets.setPadding(new Insets(12));
 
+        // --- ACCIÓN: Ir a Mis Tickets ---
+        btnTickets.setOnAction(e -> new MisTicketsView(stage).mostrar());
+
         Region spacer = new Region();
         VBox.setVgrow(spacer, Priority.ALWAYS);
 
@@ -62,6 +66,7 @@ public class DashboardUsuarioView {
         sidebar.getChildren().addAll(lblLogo, btnDashboard, btnTickets, spacer, btnLogout);
         rootLayout.setLeft(sidebar);
 
+        // --- PANEL CENTRAL ---
         VBox centerPanel = new VBox(20);
         centerPanel.setPadding(new Insets(30));
         centerPanel.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
@@ -91,6 +96,11 @@ public class DashboardUsuarioView {
 
             Button btnReservar = new Button("Reservar →");
             btnReservar.setStyle("-fx-background-color: transparent; -fx-border-color: " + LoginView.COLOR_HIGHLIGHT_NARANJA + "; -fx-border-radius: 5; -fx-text-fill: " + LoginView.COLOR_HIGHLIGHT_NARANJA + "; -fx-cursor: hand;");
+
+            btnReservar.setOnAction(e -> {
+                ReservaView reservaView = new ReservaView(stage, evento);
+                reservaView.mostrar();
+            });
 
             card.getChildren().addAll(imgPlaceholder, lblNombre, lblDetalle, new Separator(), btnReservar);
             gridEventos.getChildren().add(card);
