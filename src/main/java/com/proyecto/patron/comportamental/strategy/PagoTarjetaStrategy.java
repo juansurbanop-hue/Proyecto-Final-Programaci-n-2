@@ -18,10 +18,10 @@ public class PagoTarjetaStrategy implements IEstrategiaPago {
     @Override
     public boolean pagar(double monto) {
         if (!validarPago()) {
-            System.out.println("[TarjetaStrategy] ❌ Tarjeta inválida.");
+            System.out.println("[TarjetaStrategy]  Tarjeta inválida.");
             return false;
         }
-        System.out.printf("[TarjetaStrategy] ✅ Pago de $%.2f con %s ...%s%n",
+        System.out.printf("[TarjetaStrategy] Pago ",
                 monto, franquicia,
                 numeroTarjeta.substring(numeroTarjeta.length() - 4));
         return true;
@@ -29,7 +29,7 @@ public class PagoTarjetaStrategy implements IEstrategiaPago {
 
     @Override
     public boolean procesarReembolso() {
-        System.out.println("[TarjetaStrategy] 🔄 Reembolso procesado a tarjeta "
+        System.out.println("[TarjetaStrategy] Reembolso procesado a tarjeta "
                 + franquicia + " ..." + numeroTarjeta.substring(numeroTarjeta.length() - 4));
         return true;
     }

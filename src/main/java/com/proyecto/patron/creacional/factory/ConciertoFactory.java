@@ -5,6 +5,10 @@ import com.proyecto.model.evento.EventoConcierto;
 import com.proyecto.model.ubicacion.Recinto;
 import com.proyecto.patron.comportamental.state.evento.EventoPublicadoState;
 
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+
 public class ConciertoFactory implements IEventoFactory {
 
     private String artistaPorDefecto;
@@ -18,14 +22,16 @@ public class ConciertoFactory implements IEventoFactory {
     }
 
     @Override
-    public Evento crearEvento(String idEvento, String nombre, String descripcion, String fecha, Recinto recinto) {
+    public Evento crearEvento(String idEvento, String nombre, String descripcion, Date fecha, Recinto recinto) {
         EventoConcierto concierto = new EventoConcierto();
         concierto.setIdEvento(idEvento);
         concierto.setNombre(nombre);
         concierto.setDescripcion(descripcion);
         concierto.setFecha(fecha);
-        concierto.setRecinto(recinto);
-        concierto.setArtistaPrincipal(artistaPorDefecto);
+        concierto.setRecintoAsociado(recinto);
+        List<String> artistas = new ArrayList<>();
+        artistas.add(artistaPorDefecto);
+        concierto.setArtistas(artistas);
         concierto.setEstado(new EventoPublicadoState());
 
         System.out.println("[CONCIERTO CREADO] ID: " + idEvento +

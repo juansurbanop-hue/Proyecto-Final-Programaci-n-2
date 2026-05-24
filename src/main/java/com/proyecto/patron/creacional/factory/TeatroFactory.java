@@ -5,6 +5,8 @@ import com.proyecto.model.evento.EventoTeatro;
 import com.proyecto.model.ubicacion.Recinto;
 import com.proyecto.patron.comportamental.state.evento.EventoPublicadoState;
 
+import java.util.Date;
+
 
 public class TeatroFactory implements IEventoFactory {
 
@@ -19,14 +21,14 @@ public class TeatroFactory implements IEventoFactory {
     }
 
     @Override
-    public Evento crearEvento(String idEvento, String nombre, String descripcion, String fecha, Recinto recinto) {
+    public Evento crearEvento(String idEvento, String nombre, String descripcion, Date fecha, Recinto recinto) {
         EventoTeatro teatro = new EventoTeatro();
         teatro.setIdEvento(idEvento);
         teatro.setNombre(nombre);
         teatro.setDescripcion(descripcion);
         teatro.setFecha(fecha);
-        teatro.setRecinto(recinto);
-        teatro.setObraNombre(obraPorDefecto);
+        teatro.setRecintoAsociado(recinto);
+        teatro.setObra(obraPorDefecto);
         teatro.setEstado(new EventoPublicadoState());
 
         System.out.println("[TEATRO CREADO] ID: " + idEvento +
