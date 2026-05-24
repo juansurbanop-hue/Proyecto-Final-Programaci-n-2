@@ -5,24 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/GestorDatos.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/EntradaDecoratorBase.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/EntradaDecoratorBase.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/IEntradaDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/IEntradaDecorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/MerchandisingDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/MerchandisingDecorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/ParqueaderoDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/ParqueaderoDecorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/SeguroDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/SeguroDecorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/VIPDecorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/decorator/VIPDecorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/CompraFacade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/CompraFacade.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GeneradorTicket.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GeneradorTicket.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GestorAsientos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GestorAsientos.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/PasarelaPago.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/PasarelaPago.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/ServicioNotificacion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/ServicioNotificacion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/IGestionEventos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/IGestionEventos.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosReal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosReal.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
@@ -57,6 +54,7 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",

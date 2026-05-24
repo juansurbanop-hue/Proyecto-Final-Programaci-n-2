@@ -1,5 +1,6 @@
 package com.proyecto.patron.estructural.proxy;
 
+import com.proyecto.patron.creacional.singleton.GestorDatos;
 import com.proyecto.model.evento.Evento;
 import com.proyecto.model.ubicacion.Asiento;
 
