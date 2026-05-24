@@ -4,55 +4,36 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/compra/Compra.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/compra/Compra.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/entrada/Entrada.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/entrada/Entrada.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/entrada/EstadoEntrada.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/entrada/EstadoEntrada.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoConcierto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoConcierto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoConferencia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoConferencia.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoTeatro.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/EventoTeatro.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/incidencia/Incidencia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/incidencia/Incidencia.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/incidencia/TipoIncidencia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/incidencia/TipoIncidencia.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/pago/EstadoPago.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/pago/EstadoPago.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/pago/Pago.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/pago/Pago.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Asiento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Asiento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/EstadoAsiento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/EstadoAsiento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Recinto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Recinto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Tarifa.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Tarifa.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Zona.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Zona.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Usuario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Usuario.java" afterDir="false" />
-    </list>
+    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SWAP_SIDES_IN_COMPARE_BRANCHES" value="true" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "juanjramirezl1"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;juanjramirezl1&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/juansurbanop-hue/Proyecto-Final-Programacion-2.git",
-    "accountId": "ec2169d1-d2c1-4b29-beb9-82523760ca39"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/juansurbanop-hue/Proyecto-Final-Programacion-2.git&quot;,
+    &quot;accountId&quot;: &quot;ec2169d1-d2c1-4b29-beb9-82523760ca39&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3Dmy9xmXxL3EgLn6yzaTNzmisXr" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -65,7 +46,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "949203df",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
