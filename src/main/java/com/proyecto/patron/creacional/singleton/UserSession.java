@@ -38,10 +38,10 @@ public class UserSession {
         this.horaLogin = LocalDateTime.now();
         this.estaAutenticado = true;
 
-        System.out.println("[LOGIN] Usuario: " + usuario.getNombreCompleto() +
+        System.out.println("[LOGIN] Usuario: " + usuario.getNombre() +
                 " | Hora: " + horaLogin);
 
-        if (usuario instanceof Administrador) {
+        if (usuario.getRol().equals("ADMIN")) {
             System.out.println("[ADMIN] Se inició sesión como Administrador");
         }
 
@@ -52,7 +52,7 @@ public class UserSession {
     public void logout() {
         if (estaAutenticado) {
             this.horaLogout = LocalDateTime.now();
-            System.out.println("[LOGOUT] Usuario: " + usuarioActual.getNombreCompleto() +
+            System.out.println("[LOGOUT] Usuario: " + usuarioActual.getNombre() +
                     " | Hora: " + horaLogout);
 
             this.usuarioActual = null;
@@ -74,7 +74,8 @@ public class UserSession {
 
 
     public boolean esAdministrador() {
-        return estaAutenticado && usuarioActual instanceof Administrador;
+        return estaAutenticado && usuarioActual != null
+                && usuarioActual.getRol().equals("ADMIN");
     }
 
 
@@ -102,9 +103,9 @@ public class UserSession {
 
         if (estaAutenticado) {
             sb.append("Estado: Activo\n");
-            sb.append("Usuario: ").append(usuarioActual.getNombreCompleto()).append("\n");
+            sb.append("Usuario: ").append(usuarioActual.getNombre()).append("\n");
             sb.append("ID: ").append(usuarioActual.getIdUsuario()).append("\n");
-            sb.append("Email: ").append(usuarioActual.getCorreoElectronico()).append("\n");
+            sb.append("Email: ").append(usuarioActual.getCorreo()).append("\n");
             sb.append("Tipo: ").append(esAdministrador() ? "Administrador" : "Usuario").append("\n");
             sb.append("Login: ").append(horaLogin).append("\n");
             sb.append("Tiempo activo: ").append(obtenerTiempoSesionMinutos()).append(" minutos\n");
@@ -130,7 +131,7 @@ public class UserSession {
     public String toString() {
         return "UserSession{" +
                 "autenticado=" + estaAutenticado +
-                ", usuario=" + (usuarioActual != null ? usuarioActual.getNombreCompleto() : "ninguno") +
+                ", usuario=" + (usuarioActual != null ? usuarioActual.getNombre() : "ninguno") +
                 ", horaLogin=" + horaLogin +
                 '}';
     }

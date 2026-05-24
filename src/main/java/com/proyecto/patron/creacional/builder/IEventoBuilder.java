@@ -1,6 +1,7 @@
 package com.proyecto.patron.creacional.builder;
 
 import java.time.LocalDateTime;
+import java.util.Date;
 
 import com.proyecto.model.evento.Evento;
 import com.proyecto.model.ubicacion.Recinto;
@@ -19,7 +20,7 @@ public interface IEventoBuilder {
 
     void setCiudad(String ciudad);
 
-    void setFecha(LocalDateTime fecha);
+    void setFecha(Date fecha);
 
     void setRecinto(Recinto recinto);
 

@@ -3,7 +3,7 @@ package com.proyecto.model.usuario;
 public class Administrador {
     private String idAdministrador;
     private String nombre;
-    private String correoElectronico;
+    private String correo;
     private String codigoEmpleado;
 
     public Administrador() {}
@@ -11,7 +11,7 @@ public class Administrador {
     public Administrador(String idAdministrador, String nombre) {
         this.idAdministrador = idAdministrador;
         this.nombre = nombre;
-        this.correoElectronico = correoElectronico;
+        this.correo = correo;
         this.codigoEmpleado = codigoEmpleado;
     }
 
@@ -94,9 +94,9 @@ public class Administrador {
         this.nombre = nombre;
     }
 
-    public String getCorreoElectronico() { return correoElectronico; }
+    public String getCorreoElectronico() { return correo; }
     public void setCorreoElectronico(String correoElectronico) {
-        this.correoElectronico = correoElectronico;
+        this.correo = correoElectronico;
     }
 
     public String getCodigoEmpleado()    { return codigoEmpleado; }

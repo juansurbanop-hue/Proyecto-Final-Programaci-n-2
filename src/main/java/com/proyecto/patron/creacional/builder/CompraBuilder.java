@@ -21,7 +21,6 @@ public class CompraBuilder implements ICompraBuilder {
     public void reset() {
         compra = new Compra();
         compra.setEstado(new CompraCreadaState());
-        compra.setEntradas(new ArrayList<>());
         compra.setTotal(0);
     }
 
@@ -48,7 +47,7 @@ public class CompraBuilder implements ICompraBuilder {
     @Override
     public void agregarEntrada(Entrada entrada) {
         if (entrada != null) {
-            compra.addEntrada(entrada);
+            compra.addItem(entrada);
         }
     }
 

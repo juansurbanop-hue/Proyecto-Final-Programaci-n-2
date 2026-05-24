@@ -1,7 +1,9 @@
 package com.proyecto.patron.estructural.facade;
 
 import com.proyecto.model.compra.Compra;
+import com.proyecto.model.pago.EstadoPago;
 import com.proyecto.model.pago.Pago;
+import com.proyecto.patron.comportamental.state.compra.IEstadoCompra;
 
 public class CompraFacade {
     private final GestorAsientos        gestorAsientos;
@@ -66,7 +68,7 @@ public class CompraFacade {
 
 
             Pago pago = compra.getPago();
-            if (pago != null && pago.isExitoso()) {
+            if (pago != null && pago.getEstado() == EstadoPago.APROBADO) {
                 pasarelaPago.procesarReembolso(pago);
             }
 
@@ -84,7 +86,7 @@ public class CompraFacade {
         }
     }
 
-    public EstadoCompra consultarEstadoCompra(String id) {
+    public IEstadoCompra consultarEstadoCompra(String id) {
         System.out.println("[CompraFacade] Consultando estado compra: " + id);
 
         return null;

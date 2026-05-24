@@ -1,5 +1,8 @@
 package com.proyecto.patron.estructural.proxy;
 
+import com.proyecto.model.evento.EventoConcierto;
+import com.proyecto.model.evento.EventoConferencia;
+import com.proyecto.model.evento.EventoTeatro;
 import com.proyecto.patron.creacional.singleton.GestorDatos;
 import com.proyecto.model.evento.Evento;
 import com.proyecto.model.ubicacion.Asiento;
@@ -16,7 +19,16 @@ public class GestionEventosReal implements IGestionEventos {
     @Override
     public Evento crearEvento(Map<String, String> datos) {
         System.out.println("[GestionReal] Creando evento: " + datos.get("nombre"));
-        Evento nuevoEvento = new Evento();
+
+        String tipo = datos.getOrDefault("tipo", "CONCIERTO");
+        Evento nuevoEvento;
+
+        switch (tipo.toUpperCase()) {
+            case "TEATRO"      -> nuevoEvento = new EventoTeatro();
+            case "CONFERENCIA" -> nuevoEvento = new EventoConferencia();
+            default            -> nuevoEvento = new EventoConcierto();
+        }
+
         nuevoEvento.setNombre(datos.get("nombre"));
         nuevoEvento.setDescripcion(datos.get("descripcion"));
         nuevoEvento.setCiudad(datos.get("ciudad"));
@@ -58,7 +70,7 @@ public class GestionEventosReal implements IGestionEventos {
         System.out.println("[GestionReal] Cancelando evento ID: " + id);
         return GestorDatos.getInstance().buscarEventoPorId(id)
                 .map(e -> {
-                    e.cancelarEvento();
+                    e.cancelarEvento("Razón de cancelación");
                     return true;
                 }).orElse(false);
     }

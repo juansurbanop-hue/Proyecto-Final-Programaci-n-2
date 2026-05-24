@@ -20,10 +20,10 @@ public class PagoEfectivoStrategy implements IEstrategiaPago {
     @Override
     public boolean pagar(double monto) {
         if (!validarPago()) {
-            System.out.println("[EfectivoStrategy] ❌ Código de referencia inválido.");
+            System.out.println("[EfectivoStrategy]  Código de referencia inválido.");
             return false;
         }
-        System.out.printf("[EfectivoStrategy] ✅ Pago en efectivo de $%.2f%n", monto);
+        System.out.printf("[EfectivoStrategy] Pago en efectivo ", monto);
         System.out.println("   Código: " + codigoReferencia);
         System.out.println("   Entidad: " + entidad);
         System.out.println("   Fecha límite: " + fechaLimite);
@@ -32,7 +32,7 @@ public class PagoEfectivoStrategy implements IEstrategiaPago {
 
     @Override
     public boolean procesarReembolso() {
-        System.out.println("[EfectivoStrategy] 🔄 Reembolso en efectivo en " + entidad);
+        System.out.println("[EfectivoStrategy]  Reembolso en efectivo en " + entidad);
         return true;
     }
 

@@ -1,6 +1,9 @@
 package com.proyecto.patron.creacional.builder;
 
 import java.time.LocalDateTime;
+import java.util.Calendar;
+import java.util.Date;
+
 import com.proyecto.model.compra.Compra;
 import com.proyecto.model.entrada.Entrada;
 import com.proyecto.model.evento.Evento;
@@ -55,7 +58,9 @@ public class Director {
         builder.setNombre(nombre);
         builder.setDescripcion(descripcion);
         builder.setRecinto(recinto);
-        builder.setFecha(LocalDateTime.now().plusDays(15));
+        Calendar cal = Calendar.getInstance();
+        cal.add(Calendar.DAY_OF_MONTH, 15);
+        Date fecha = cal.getTime();
 
         return builder.build();
     }
@@ -72,7 +77,9 @@ public class Director {
         builder.setNombre(nombre);
         builder.setDescripcion(descripcion);
         builder.setRecinto(recinto);
-        builder.setFecha(LocalDateTime.now().plusDays(7));
+        Calendar cal = Calendar.getInstance();
+        cal.add(Calendar.DAY_OF_MONTH, 7);
+        Date fecha = cal.getTime();
 
         return builder.build();
     }

@@ -18,17 +18,17 @@ public class PagoTransferenciaStrategy implements IEstrategiaPago {
     @Override
     public boolean pagar(double monto) {
         if (!validarPago()) {
-            System.out.println("[TransferenciaStrategy] ❌ Datos de transferencia inválidos.");
+            System.out.println("[TransferenciaStrategy]  Datos de transferencia inválidos.");
             return false;
         }
-        System.out.printf("[TransferenciaStrategy] ✅ Transferencia de $%.2f desde %s - %s%n",
+        System.out.printf("[TransferenciaStrategy]  Transferencia ",
                 monto, banco, tipoCuenta);
         return true;
     }
 
     @Override
     public boolean procesarReembolso() {
-        System.out.println("[TransferenciaStrategy] 🔄 Reembolso a cuenta "
+        System.out.println("[TransferenciaStrategy]  Reembolso a cuenta "
                 + cuentaOrigen + " en " + banco);
         return true;
     }

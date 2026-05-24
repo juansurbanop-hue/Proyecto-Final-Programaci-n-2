@@ -1,6 +1,9 @@
 package com.proyecto.patron.creacional.builder;
 
 import java.time.LocalDateTime;
+import java.util.Date;
+
+
 import com.proyecto.model.evento.Evento;
 import com.proyecto.model.evento.EventoConcierto;
 import com.proyecto.model.ubicacion.Recinto;
@@ -44,16 +47,15 @@ public class EventoBuilder implements IEventoBuilder {
     }
 
     @Override
-    public void setFecha(LocalDateTime fecha) {
-        // Evento.setFecha() espera String, convertir LocalDateTime
+    public void setFecha(Date fecha) {
         if (fecha != null) {
-            evento.setFecha(fecha.toString());
+            evento.setFecha(fecha);
         }
     }
 
     @Override
     public void setRecinto(Recinto recinto) {
-        evento.setRecinto(recinto);
+        evento.setRecintoAsociado(recinto);
     }
 
     @Override

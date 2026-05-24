@@ -53,9 +53,9 @@ public abstract class Evento {
             this.estado.pausar(this);
         }
     }
-    public void cancelarEvento() {
+    public void cancelarEvento(String razon) {
         if (this.estado != null) {
-            this.estado.cancelar(this);
+            this.estado.cancelar(this, razon);
         }
     }
 
@@ -81,9 +81,27 @@ public abstract class Evento {
         this.observadores.remove(o);
     }
 
-    public void notificarObservadores(String mensaje) {
+    public void notificarEventoPublicado() {
         for (IObservadorEvento observador : observadores) {
-            observador.notificar(mensaje);
+            observador.notificarEventoPublicado(this.idEvento, this.nombre);
+        }
+    }
+
+    public void notificarEventoPausado() {
+        for (IObservadorEvento observador : observadores) {
+            observador.notificarEventoPausado(this.idEvento, this.nombre);
+        }
+    }
+
+    public void notificarEventoCancelado(String razon) {
+        for (IObservadorEvento observador : observadores) {
+            observador.notificarEventoCancelado(this.idEvento, this.nombre,  razon);
+        }
+    }
+
+    public void notificarEventoFinalizado() {
+        for (IObservadorEvento observador : observadores) {
+            observador.notificarEventoFinalizado(this.idEvento, this.nombre);
         }
     }
 
@@ -95,54 +113,66 @@ public abstract class Evento {
     public void setIdEvento(String idEvento) {
         this.idEvento = idEvento;
     }
+
     public String getNombre() {
         return nombre;
     }
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
+
     public String getCategoria() {
         return categoria;
     }
     public void setCategoria(String categoria) {
         this.categoria = categoria;
     }
+
     public String getDescripcion() {
         return descripcion;
     }
     public void setDescripcion(String descripcion) {
         this.descripcion = descripcion;
     }
+
     public String getCiudad() {
         return ciudad;
     }
     public void setCiudad(String ciudad) {
         this.ciudad = ciudad;
     }
+
     public Date getFecha() {
         return fecha;
     }
     public void setFecha(Date fecha) {
         this.fecha = fecha;
     }
+
     public String getHora() {
         return hora;
     }
     public void setHora(String hora) {
         this.hora = hora;
     }
+
+
+    public void setEstado(IEstadoEvento estado){this.estado = estado;}
+
     public String getPoliticas() {
         return politicas;
     }
     public void setPoliticas(String politicas) {
         this.politicas = politicas;
     }
+
     public Recinto getRecintoAsociado() {
         return recintoAsociado;
     }
     public void setRecintoAsociado(Recinto recintoAsociado) {
         this.recintoAsociado = recintoAsociado;
     }
+
     public List<IObservadorEvento> getObservadores() {
         return observadores;
     }

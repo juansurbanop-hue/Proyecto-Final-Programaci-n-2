@@ -29,7 +29,7 @@ public class GestorDatos {
         return instancia;
     }
 
-    // ── Eventos ─────────────────────────────────────────────
+
     public List<Evento> getEventos()      { return eventos; }
     public void agregarEvento(Evento e)   { eventos.add(e); }
     public void eliminarEvento(String id) {
@@ -41,19 +41,19 @@ public class GestorDatos {
                 .findFirst();
     }
 
-    // ── Compras ─────────────────────────────────────────────
+
     public List<Compra> getCompras()    { return compras; }
     public void agregarCompra(Compra c) { compras.add(c); }
 
-    // ── Usuarios ────────────────────────────────────────────
+
     public List<Usuario> getUsuarios()    { return usuarios; }
     public void agregarUsuario(Usuario u) { usuarios.add(u); }
 
-    // ── Recintos ────────────────────────────────────────────
+
     public List<Recinto> getRecintos()      { return recintos; }
     public void agregarRecinto(Recinto r)   { recintos.add(r); }
 
-    // ── Asientos ────────────────────────────────────────────
+
     public Optional<Asiento> buscarAsientoPorId(String id) {
         return recintos.stream()
                 .flatMap(r -> r.getConjuntoZonas().stream())
@@ -62,7 +62,7 @@ public class GestorDatos {
                 .findFirst();
     }
 
-    // ── Incidencias ─────────────────────────────────────────
+
     public List<Incidencia> getIncidencias()    { return incidencias; }
     public void agregarIncidencia(Incidencia i) { incidencias.add(i); }
 }
