@@ -1,88 +1,73 @@
 package com.proyecto;
 
-import com.proyecto.model.usuario.Usuario;
-import com.proyecto.model.ubicacion.Recinto;
-import com.proyecto.model.ubicacion.Zona;
+import com.proyecto.model.evento.EventoConcierto;
 import com.proyecto.model.ubicacion.Asiento;
 import com.proyecto.model.ubicacion.EstadoAsiento;
+import com.proyecto.model.ubicacion.Recinto;
 import com.proyecto.model.ubicacion.Tarifa;
+import com.proyecto.model.ubicacion.Zona;
+import com.proyecto.model.usuario.Usuario;
 import com.proyecto.patron.creacional.singleton.GestorDatos;
-import com.proyecto.patron.creacional.singleton.UserSession;
+import com.proyecto.view.LoginView;
+import javafx.application.Application;
+import javafx.stage.Stage;
 
 import java.util.ArrayList;
+import java.util.Date;
 
-public class Main {
+public class Main extends Application {
 
     public static void main(String[] args) {
+        launch(args);
+    }
 
-        System.out.println("========================================");
-        System.out.println("   PLATAFORMA DE GESTIÓN DE EVENTOS     ");
-        System.out.println("========================================\n");
+    @Override
+    public void start(Stage primaryStage) {
+        primaryStage.setTitle("TicketMaster - Core de Gestión Segura");
 
-
+        // Inicializar datos
         GestorDatos gd = GestorDatos.getInstance();
+        gd.cargarDatosTxt();
 
-
-        Usuario usuario1 = new Usuario(
-                "U001", "Ana García", "ana@mail.com", "3001234567", "TARJETA", "USUARIO"
-        );
-        Usuario usuario2 = new Usuario(
-                "U002", "Pedro Martínez", "pedro@mail.com", "3109876543", "PSE", "USUARIO"
-        );
-        Usuario usuarioAdmin = new Usuario(
-                "U003", "Admin Sistema", "admin@proyecto.com", "3009999999", "TARJETA", "ADMIN"
-        );
-
-        gd.agregarUsuario(usuario1);
-        gd.agregarUsuario(usuario2);
-        gd.agregarUsuario(usuarioAdmin);
-        System.out.println(" Usuarios creados: " + gd.getUsuarios().size());
-
-
-        Zona zonaVIP = new Zona(
-                "Z001", "VIP", 12, 350000, new ArrayList<>(), new Tarifa()
-        );
-
-        for (int i = 1; i <= 12; i++) {
-            Asiento asiento = new Asiento(
-                    "Z001-A-" + String.format("%02d", i),
-                    "A", i,
-                    EstadoAsiento.DISPONIBLE,
-                    zonaVIP
-            );
-            zonaVIP.getConfiguracionAsientos().add(asiento);
+        if (gd.getUsuarios().isEmpty()) {
+            inicializarUsuariosPorDefecto();
+            gd.guardarDatosTxt();
         }
 
-        Zona zonaGeneral = new Zona(
-                "Z002", "General", 72, 80000, new ArrayList<>(), new Tarifa()
-        );
+        inicializarInfraestructuraSimulada();
 
+        // Lanzar la primera vista
+        new LoginView(primaryStage).mostrar();
+    }
 
-        Recinto estadio = new Recinto(
-                "R001", "Estadio Centenario",
-                "Av. Centenario #45", "Armenia",
-                new ArrayList<>()
-        );
+    private void inicializarUsuariosPorDefecto() {
+        GestorDatos gd = GestorDatos.getInstance();
+        gd.agregarUsuario(new Usuario("U001", "Ana García", "ana@mail.com", "3001234567", "TARJETA", "USUARIO", "clave1234"));
+        gd.agregarUsuario(new Usuario("U002", "Pedro Martínez", "pedro@mail.com", "3109876543", "PSE", "USUARIO", "password21"));
+        gd.agregarUsuario(new Usuario("U003", "Admin Sistema", "admin@proyecto.com", "3009999999", "TARJETA", "ADMIN", "admin2026"));
+    }
+
+    private void inicializarInfraestructuraSimulada() {
+        GestorDatos gd = GestorDatos.getInstance();
+        Zona zonaVIP = new Zona("Z001", "VIP", 12, 350000, new ArrayList<>(), new Tarifa());
+        for (int i = 1; i <= 12; i++) {
+            zonaVIP.getConfiguracionAsientos().add(new Asiento("Z001-A-" + String.format("%02d", i), "A", i, EstadoAsiento.DISPONIBLE, zonaVIP));
+        }
+        Zona zonaGeneral = new Zona("Z002", "General", 72, 80000, new ArrayList<>(), new Tarifa());
+
+        Recinto estadio = new Recinto("R001", "Estadio Centenario", "Av. Centenario #45", "Armenia", new ArrayList<>());
         estadio.agregarZona(zonaVIP);
         estadio.agregarZona(zonaGeneral);
         gd.agregarRecinto(estadio);
+<<<<<<< HEAD
         System.out.println(" Recintos creados: " + gd.getRecintos().size());
+=======
+>>>>>>> niiki
 
+        gd.agregarEvento(new EventoConcierto("E001", "Rock Festival", "Concierto", "Festival de Rock", "Armenia",
+                new Date(), "20:00", null, "Sin políticas", estadio, new ArrayList<>(), "Rock", 120, true));
 
-        UserSession session = UserSession.obtenerInstancia();
-
-        System.out.println("\n--- Login usuario normal ---");
-        session.login(usuario1);
-        System.out.println("¿Es admin? " + session.esAdministrador());
-        session.logout();
-
-        System.out.println("\n--- Login administrador ---");
-        session.login(usuarioAdmin);
-        System.out.println("¿Es admin? " + session.esAdministrador());
-        System.out.println(session.obtenerInformacionSesion());
-
-        System.out.println("========================================");
-        System.out.println("   PLATAFORMA INICIALIZADA            ");
-        System.out.println("========================================");
+        gd.agregarEvento(new EventoConcierto("E002", "Jazz Night Live", "Concierto", "Noche de Jazz", "Armenia",
+                new Date(), "21:00", null, "Sin políticas", estadio, new ArrayList<>(), "Jazz", 90, true));
     }
 }

@@ -5,7 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se implementa dentro del proyecto el paquete de observer completo">
+<<<<<<< HEAD
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+=======
+      <change afterPath="$PROJECT_DIR$/src/test/java/AsientoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/DecoratorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/GestorDatosTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/IncidenciaTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ObserverTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/PagoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ProxyTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/RecintoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/StrategyTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/UserSessionTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/UsuarioTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ZonaTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+>>>>>>> niiki
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,6 +32,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="module-info" />
         <option value="Class" />
       </list>
     </option>
@@ -46,6 +64,9 @@
   &quot;associatedIndex&quot;: 2
 }</component>
   <component name="ProjectId" id="3Dmy9xmXxL3EgLn6yzaTNzmisXr" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -54,6 +75,21 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Application.Main.executor": "Run",
+<<<<<<< HEAD
+=======
+    "JUnit.AsientoTest.executor": "Run",
+    "JUnit.DecoratorTest.executor": "Run",
+    "JUnit.GestorDatosTest.executor": "Run",
+    "JUnit.IncidenciaTest.executor": "Run",
+    "JUnit.ObserverTest.executor": "Run",
+    "JUnit.PagoTest.executor": "Run",
+    "JUnit.ProxyTest.executor": "Run",
+    "JUnit.RecintoTest.executor": "Run",
+    "JUnit.StrategyTest.executor": "Run",
+    "JUnit.UserSessionTest.executor": "Run",
+    "JUnit.UsuarioTest.executor": "Run",
+    "JUnit.ZonaTest.executor": "Run",
+>>>>>>> niiki
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -68,12 +104,80 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
+<<<<<<< HEAD
     "project.structure.proportion": "0.0",
+=======
+    "project.structure.proportion": "0.15",
+>>>>>>> niiki
     "project.structure.side.proportion": "0.0",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager" selected="JUnit.ProxyTest">
+    <configuration name="Main" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="com.proyecto.Main" />
+      <module name="Proyecto" />
+      <option name="VM_PARAMETERS" value="--module-path &quot;C:\Users\alzat\.m2\repository\org\openjfx\javafx-controls\21.0.2;C:\Users\alzat\.m2\repository\org\openjfx\javafx-graphics\21.0.2;C:\Users\alzat\.m2\repository\org\openjfx\javafx-base\21.0.2;C:\Users\alzat\.m2\repository\org\openjfx\javafx-fxml\21.0.2&quot; --add-modules javafx.controls,javafx.fxml" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DecoratorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Proyecto" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DecoratorTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ObserverTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Proyecto" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ObserverTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProxyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Proyecto" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ProxyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrategyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Proyecto" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="StrategyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserSessionTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Proyecto" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="UserSessionTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ProxyTest" />
+        <item itemvalue="JUnit.DecoratorTest" />
+        <item itemvalue="JUnit.ObserverTest" />
+        <item itemvalue="JUnit.StrategyTest" />
+        <item itemvalue="JUnit.UserSessionTest" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
