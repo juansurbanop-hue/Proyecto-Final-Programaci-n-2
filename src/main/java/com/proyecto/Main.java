@@ -19,10 +19,10 @@ public class Main {
         System.out.println("   PLATAFORMA DE GESTIÓN DE EVENTOS     ");
         System.out.println("========================================\n");
 
-        // ── 1. Inicializar GestorDatos ───────────────────────
+
         GestorDatos gd = GestorDatos.getInstance();
 
-        // ── 2. Crear usuarios de prueba ──────────────────────
+
         Usuario usuario1 = new Usuario(
                 "U001", "Ana García", "ana@mail.com", "3001234567", "TARJETA", "USUARIO"
         );
@@ -36,9 +36,9 @@ public class Main {
         gd.agregarUsuario(usuario1);
         gd.agregarUsuario(usuario2);
         gd.agregarUsuario(usuarioAdmin);
-        System.out.println("✅ Usuarios creados: " + gd.getUsuarios().size());
+        System.out.println(" Usuarios creados: " + gd.getUsuarios().size());
 
-        // ── 3. Crear zonas y asientos ────────────────────────
+
         Zona zonaVIP = new Zona(
                 "Z001", "VIP", 12, 350000, new ArrayList<>(), new Tarifa()
         );
@@ -57,7 +57,7 @@ public class Main {
                 "Z002", "General", 72, 80000, new ArrayList<>(), new Tarifa()
         );
 
-        // ── 4. Crear recinto ─────────────────────────────────
+
         Recinto estadio = new Recinto(
                 "R001", "Estadio Centenario",
                 "Av. Centenario #45", "Armenia",
@@ -68,7 +68,7 @@ public class Main {
         gd.agregarRecinto(estadio);
         System.out.println("✅ Recintos creados: " + gd.getRecintos().size());
 
-        // ── 5. Probar UserSession ────────────────────────────
+
         UserSession session = UserSession.obtenerInstancia();
 
         System.out.println("\n--- Login usuario normal ---");
@@ -82,7 +82,7 @@ public class Main {
         System.out.println(session.obtenerInformacionSesion());
 
         System.out.println("========================================");
-        System.out.println("   PLATAFORMA INICIALIZADA ✅           ");
+        System.out.println("   PLATAFORMA INICIALIZADA            ");
         System.out.println("========================================");
     }
 }
