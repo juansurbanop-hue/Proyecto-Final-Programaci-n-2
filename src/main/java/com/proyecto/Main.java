@@ -66,7 +66,7 @@ public class Main {
         estadio.agregarZona(zonaVIP);
         estadio.agregarZona(zonaGeneral);
         gd.agregarRecinto(estadio);
-        System.out.println("✅ Recintos creados: " + gd.getRecintos().size());
+        System.out.println(" Recintos creados: " + gd.getRecintos().size());
 
 
         UserSession session = UserSession.obtenerInstancia();
