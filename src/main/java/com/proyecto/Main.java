@@ -24,13 +24,13 @@ public class Main {
 
 
         Usuario usuario1 = new Usuario(
-                "U001", "Ana García", "ana@mail.com", "3001234567", "TARJETA", "USUARIO"
+                "U001", "Ana García", "ana@mail.com", "3001234567", "TARJETA", "USUARIO", "clave1234"
         );
         Usuario usuario2 = new Usuario(
-                "U002", "Pedro Martínez", "pedro@mail.com", "3109876543", "PSE", "USUARIO"
+                "U002", "Pedro Martínez", "pedro@mail.com", "3109876543", "PSE", "USUARIO", "clave2345"
         );
         Usuario usuarioAdmin = new Usuario(
-                "U003", "Admin Sistema", "admin@proyecto.com", "3009999999", "TARJETA", "ADMIN"
+                "U003", "Admin Sistema", "admin@proyecto.com", "3009999999", "TARJETA", "ADMIN", "clave3456"
         );
 
         gd.agregarUsuario(usuario1);
@@ -66,7 +66,7 @@ public class Main {
         estadio.agregarZona(zonaVIP);
         estadio.agregarZona(zonaGeneral);
         gd.agregarRecinto(estadio);
-        System.out.println(" Recintos creados: " + gd.getRecintos().size());
+        System.out.println("✅ Recintos creados: " + gd.getRecintos().size());
 
 
         UserSession session = UserSession.obtenerInstancia();
