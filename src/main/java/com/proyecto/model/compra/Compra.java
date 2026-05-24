@@ -5,162 +5,117 @@ import com.proyecto.model.evento.Evento;
 import com.proyecto.model.pago.Pago;
 import com.proyecto.model.usuario.Usuario;
 import com.proyecto.patron.comportamental.state.compra.IEstadoCompra;
-import java.time.LocalDateTime;
+import com.proyecto.patron.estructural.decorator.IEntradaDecorator;
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.List;
-
 
 public class Compra {
     private String idCompra;
     private Usuario usuario;
     private Evento evento;
-    private List<Entrada> entradas;
-    private Pago pago;
+    private Date fecha;
     private double total;
-    private double subtotal;
-    private double descuento;
-    private double impuestos;
     private IEstadoCompra estado;
-    private LocalDateTime fechaCompra;
+    private List<Entrada> items = new ArrayList<>();
+    private List<IEntradaDecorator> adicionales = new ArrayList<>();
+    private Pago pago;
 
-    public Compra() {
-        this.entradas = new ArrayList<>();
-        this.fechaCompra = LocalDateTime.now();
-        this.descuento = 0;
-        this.impuestos = 0;
-    }
+    public Compra() {}
 
-    public Compra(String idCompra, Usuario usuario, Evento evento, Pago pago, double total) {
-        this();
+    public Compra(String idCompra, Usuario usuario, Evento evento, Date fecha, IEstadoCompra estado, Pago pago) {
         this.idCompra = idCompra;
         this.usuario = usuario;
         this.evento = evento;
+        this.fecha = fecha;
+        this.estado = estado;
         this.pago = pago;
-        this.total = total;
-        this.subtotal = total;
+        this.total = 0.0;
     }
 
+    public void crearCompra() {
+        if (this.estado != null) {
+        }
+    }
 
+    public void modificarCompra() {
+    }
+
+    public void cancelarCompra() {
+        if (this.estado != null) {
+            this.estado.cancelar(this);
+        }
+    }
+
+    public double calcularTotal() {
+        double sumaTotal = 0.0;
+        for (Entrada entrada : items) {
+            sumaTotal += entrada.getPrecio();
+        }
+
+        for (IEntradaDecorator adicional : adicionales) {
+            sumaTotal += adicional.getPrecio();
+        }
+
+        this.total = sumaTotal;
+        return this.total;
+    }
+
+    public void cambiarEstado(IEstadoCompra e) {
+        this.estado = e;
+    }
+    public IEstadoCompra getEstado() {
+        return this.estado;
+    }
+    public void setEstado(IEstadoCompra e) {
+        this.estado = e;
+    }
+    public List<Entrada> getItems() {
+        return this.items;
+    }
+    public List<IEntradaDecorator> getAdicionales() {
+        return this.adicionales;
+    }
     public String getIdCompra() {
         return idCompra;
     }
     public void setIdCompra(String idCompra) {
         this.idCompra = idCompra;
     }
-
     public Usuario getUsuario() {
         return usuario;
     }
     public void setUsuario(Usuario usuario) {
         this.usuario = usuario;
     }
-
     public Evento getEvento() {
         return evento;
     }
     public void setEvento(Evento evento) {
         this.evento = evento;
     }
-
-    public List<Entrada> getEntradas() {
-        return new ArrayList<>(entradas);
+    public Date getFecha() {
+        return fecha;
     }
-    public void setEntradas(List<Entrada> entradas) {
-        this.entradas = new ArrayList<>(entradas);
-        recalcularTotal();
+    public void setFecha(Date fecha) {
+        this.fecha = fecha;
     }
-
-    public Pago getPago() {
-        return pago;
-    }
-    public void setPago(Pago pago) {
-        this.pago = pago;
-    }
-
     public double getTotal() {
         return total;
     }
     public void setTotal(double total) {
         this.total = total;
     }
-
-    public double getSubtotal() {
-        return subtotal;
+    public Pago getPago() {
+        return pago;
     }
-
-    public double getDescuento() {
-        return descuento;
+    public void setPago(Pago pago) {
+        this.pago = pago;
     }
-    public void setDescuento(double descuento) {
-        this.descuento = descuento;
-        recalcularTotal();
+    public void addItem(Entrada entrada) {
+        this.items.add(entrada);
     }
-
-    public double getImpuestos() {
-        return impuestos;
-    }
-
-    public IEstadoCompra getEstado() {
-        return estado;
-    }
-    public void setEstado(IEstadoCompra estado) {
-        this.estado = estado;
-    }
-
-    public LocalDateTime getFechaCompra() {
-        return fechaCompra;
-    }
-
-
-    public void addEntrada(Entrada entrada) {
-        if (entrada != null && !entradas.contains(entrada)) {
-            this.entradas.add(entrada);
-            recalcularTotal();
-        }
-    }
-
-    public void removeEntrada(Entrada entrada) {
-        if (this.entradas.remove(entrada)) {
-            recalcularTotal();
-        }
-    }
-
-    public int getCantidadEntradas() {
-        return entradas.size();
-    }
-
-
-    private void recalcularTotal() {
-        if (entradas.isEmpty()) {
-            this.subtotal = 0;
-            this.impuestos = 0;
-            this.total = 0;
-            return;
-        }
-
-        this.subtotal = entradas.stream()
-                .mapToDouble(Entrada::getPrecioBaseCalculado)
-                .sum();
-
-        double montoDescuento = this.subtotal * (descuento / 100.0);
-        this.impuestos = (this.subtotal - montoDescuento) * 0.19;
-        this.total = this.subtotal - montoDescuento + this.impuestos;
-    }
-
-    public double getPrecioPromedio() {
-        if (entradas.isEmpty()) return 0;
-        return subtotal / entradas.size();
-    }
-
-    @Override
-    public String toString() {
-        return "Compra{" +
-                "idCompra='" + idCompra + '\'' +
-                ", usuario=" + (usuario != null ? usuario.getNombreCompleto() : "N/A") +
-                ", evento=" + (evento != null ? evento.getNombre() : "N/A") +
-                ", entradas=" + entradas.size() +
-                ", total=" + total +
-                ", estado=" + (estado != null ? estado.getClass().getSimpleName() : "N/A") +
-                '}';
+    public void addAdicional(IEntradaDecorator servicio) {
+        this.adicionales.add(servicio);
     }
 }
