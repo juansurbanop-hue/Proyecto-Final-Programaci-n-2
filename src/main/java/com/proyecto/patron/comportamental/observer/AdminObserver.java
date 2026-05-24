@@ -12,7 +12,7 @@ public class AdminObserver implements IObservadorEvento {
 
     @Override
     public void notificarEventoPublicado(String idEvento, String nombreEvento) {
-        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombreCompleto() +
+        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombre() +
                 " - Evento publicado: " + nombreEvento + " (" + idEvento + ")");
         System.out.println("   Email enviado a: " + administrador.getCorreoElectronico());
         registrarLogAdministrativo("EVENTO_PUBLICADO", idEvento, nombreEvento);
@@ -20,7 +20,7 @@ public class AdminObserver implements IObservadorEvento {
 
     @Override
     public void notificarEventoPausado(String idEvento, String nombreEvento) {
-        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombreCompleto() +
+        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombre() +
                 " - Evento pausado: " + nombreEvento + " (" + idEvento + ")");
         System.out.println("   Email enviado a: " + administrador.getCorreoElectronico());
         registrarLogAdministrativo("EVENTO_PAUSADO", idEvento, nombreEvento);
@@ -28,7 +28,7 @@ public class AdminObserver implements IObservadorEvento {
 
     @Override
     public void notificarEventoCancelado(String idEvento, String nombreEvento, String razon) {
-        System.out.println("[ADMIN NOTIFICACIÓN - CRÍTICA] " + administrador.getNombreCompleto() +
+        System.out.println("[ADMIN NOTIFICACIÓN - CRÍTICA] " + administrador.getNombre() +
                 " - Evento cancelado: " + nombreEvento + " (" + idEvento + ")");
         System.out.println("   Razón: " + razon);
         System.out.println("   Email enviado a: " + administrador.getCorreoElectronico());
@@ -37,7 +37,7 @@ public class AdminObserver implements IObservadorEvento {
 
     @Override
     public void notificarEventoFinalizado(String idEvento, String nombreEvento) {
-        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombreCompleto() +
+        System.out.println("[ADMIN NOTIFICACIÓN] " + administrador.getNombre() +
                 " - Evento finalizado: " + nombreEvento + " (" + idEvento + ")");
         System.out.println("   Email enviado a: " + administrador.getCorreoElectronico());
         registrarLogAdministrativo("EVENTO_FINALIZADO", idEvento, nombreEvento);
