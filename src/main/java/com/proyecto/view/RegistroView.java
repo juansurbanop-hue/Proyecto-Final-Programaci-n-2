@@ -37,9 +37,17 @@ public class RegistroView {
         String fieldStyle = "-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + "; -fx-text-fill: white; -fx-prompt-text-fill: #888;";
         String labelStyle = "-fx-text-fill: " + LoginView.COLOR_TEXTO_SECUNDARIO + ";";
 
-        TextField txtNombre = new TextField(); txtNombre.setPromptText("Nombre completo"); txtNombre.setStyle(fieldStyle);
-        TextField txtEmail = new TextField(); txtEmail.setPromptText("ejemplo@correo.com"); txtEmail.setStyle(fieldStyle);
-        TextField txtTelefono = new TextField(); txtTelefono.setPromptText("Teléfono celular"); txtTelefono.setStyle(fieldStyle);
+        TextField txtNombre = new TextField();
+        txtNombre.setPromptText("Nombre completo (sin números)");
+        txtNombre.setStyle(fieldStyle);
+
+        TextField txtEmail = new TextField();
+        txtEmail.setPromptText("ejemplo@correo.com");
+        txtEmail.setStyle(fieldStyle);
+
+        TextField txtTelefono = new TextField();
+        txtTelefono.setPromptText("Teléfono celular");
+        txtTelefono.setStyle(fieldStyle);
 
         ComboBox<String> comboPago = new ComboBox<>();
         comboPago.getItems().addAll("TARJETA", "PSE", "EFECTIVO");
@@ -95,6 +103,7 @@ public class RegistroView {
 
         Label lblFeedback = new Label();
         lblFeedback.setStyle("-fx-text-fill: #E74C3C; -fx-font-weight: bold; -fx-font-size: 12px;");
+        lblFeedback.setWrapText(true);
 
         Label l1 = new Label("Nombre Completo:"); l1.setStyle(labelStyle);
         Label l2 = new Label("Correo Electrónico:"); l2.setStyle(labelStyle);
@@ -113,13 +122,28 @@ public class RegistroView {
             String pass = txtPass.getText().trim();
 
             if (nombre.isEmpty() || email.isEmpty() || tel.isEmpty() || pass.isEmpty()) {
-                lblFeedback.setText("Todos los campos son obligatorios."); return;
+                lblFeedback.setText("Todos los campos son obligatorios.");
+                return;
             }
+
+            if (!nombre.matches("^[a-zA-ZáéíóúÁÉÍÓÚñÑ\\s]+$")) {
+                lblFeedback.setText("El nombre no puede contener números ni caracteres especiales.");
+                return;
+            }
+
+            if (!email.matches("^[^@\\s]+@[^@\\s]+\\.com$")) {
+                lblFeedback.setText("El correo debe tener el formato: texto@texto.com");
+                return;
+            }
+
             if (pass.length() < 8) {
-                lblFeedback.setText("¡Error! La contraseña debe tener mínimo 8 caracteres."); return;
+                lblFeedback.setText("La contraseña debe tener mínimo 8 caracteres.");
+                return;
             }
+
             if (GestorDatos.getInstance().buscarUsuarioPorCorreo(email).isPresent()) {
-                lblFeedback.setText("Este correo ya está registrado."); return;
+                lblFeedback.setText("Este correo ya está registrado en el sistema.");
+                return;
             }
 
             String nuevoId = "U" + String.format("%03d", GestorDatos.getInstance().getUsuarios().size() + 1);

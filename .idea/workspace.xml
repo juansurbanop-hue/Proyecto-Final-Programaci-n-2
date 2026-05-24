@@ -4,18 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se implementa dentro del proyecto el paquete de observer completo">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardAdminView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardUsuarioView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/LoginView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/RegistroView.java" afterDir="false" />
+    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="ajustes">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/MisTicketsView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/ReservaView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Usuario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Usuario.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraComfirmadaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraComfirmadaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/GestorDatos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/GestorDatos.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTarjetaStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTarjetaStrategy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GeneradorTicket.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/GeneradorTicket.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardAdminView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardAdminView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardUsuarioView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/DashboardUsuarioView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/view/RegistroView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/view/RegistroView.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -110,7 +107,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779495380138</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="ajustes">
+      <option name="closed" value="true" />
+      <created>1779657177405</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1779657177405</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -139,6 +144,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Se implementa dentro del proyecto el paquete de observer completo" />
-    <option name="LAST_COMMIT_MESSAGE" value="Se implementa dentro del proyecto el paquete de observer completo" />
+    <MESSAGE value="ajustes" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajustes" />
   </component>
 </project>
