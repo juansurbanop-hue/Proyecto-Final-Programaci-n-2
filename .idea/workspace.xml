@@ -5,26 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se implementa dentro del proyecto el paquete de observer completo">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Asiento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/ubicacion/Asiento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/usuario/Administrador.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoEfectivoStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoEfectivoStrategy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTarjetaStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTarjetaStrategy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTransferenciaStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/strategy/PagoTransferenciaStrategy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/CompraBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/CompraBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/Director.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/Director.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/EventoBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/EventoBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/IEventoBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/IEventoBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConciertoFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConciertoFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConferenciaFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConferenciaFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/IEventoFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/IEventoFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/TeatroFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/TeatroFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/GestorDatos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/GestorDatos.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/UserSession.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/UserSession.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/CompraFacade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/facade/CompraFacade.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosProxy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosProxy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosReal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/estructural/proxy/GestionEventosReal.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,26 +52,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;niiki&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "niiki",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

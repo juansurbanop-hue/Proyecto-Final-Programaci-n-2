@@ -2,7 +2,7 @@ package com.proyecto.model.ubicacion;
 
 public class Asiento {
     private String idAsiento;
-    private String fila;
+      private String fila;
     private int numero;
     private EstadoAsiento estado;
     private Zona zona;
