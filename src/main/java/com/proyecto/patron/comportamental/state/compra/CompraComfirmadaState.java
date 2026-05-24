@@ -17,7 +17,6 @@ public class CompraComfirmadaState implements IEstadoCompra {
     @Override
     public void confirmar(Compra compra) {
         System.out.println("[COMPRA COMPLETADA] Entradas entregadas/descargadas.");
-        // Aquí se generaría el QR o se enviarían las entradas
     }
 
     @Override
