@@ -38,7 +38,7 @@ public class GestionIncidenciasView {
         BorderPane root = new BorderPane();
         root.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
 
-        // SIDEBAR
+
         VBox sidebar = new VBox(25);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + DashboardAdminView.COLOR_BARRA_LATERAL + ";");

@@ -39,7 +39,7 @@ public class MisTicketsView {
     public void mostrar() {
         BorderPane rootLayout = new BorderPane();
 
-        // --- SIDEBAR ---
+
         VBox sidebar = new VBox(20);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + DashboardUsuarioView.COLOR_BARRA_LATERAL + ";");
@@ -49,7 +49,7 @@ public class MisTicketsView {
         lblLogo.setStyle("-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: "
                 + LoginView.COLOR_HIGHLIGHT_NARANJA + "; -fx-padding: 0 0 20 0;");
 
-        Button btnDashboard = new Button("🏠 Dashboard");
+        Button btnDashboard = new Button(" Dashboard");
         btnDashboard.setMaxWidth(Double.MAX_VALUE);
         btnDashboard.setAlignment(Pos.BASELINE_LEFT);
         btnDashboard.setStyle("-fx-background-color: transparent; -fx-text-fill: "
@@ -57,7 +57,7 @@ public class MisTicketsView {
         btnDashboard.setPadding(new Insets(12));
         btnDashboard.setOnAction(e -> new DashboardUsuarioView(stage).mostrar());
 
-        Button btnTickets = new Button("🎫 Mis Tickets");
+        Button btnTickets = new Button(" Mis Tickets");
         btnTickets.setMaxWidth(Double.MAX_VALUE);
         btnTickets.setAlignment(Pos.BASELINE_LEFT);
         btnTickets.setStyle("-fx-background-color: rgba(255,159,67,0.1); -fx-text-fill: "
@@ -74,7 +74,7 @@ public class MisTicketsView {
         btnPerfil.setPadding(new Insets(12));
         btnPerfil.setOnAction(e -> new PerfilView(stage).mostrar());
 
-        Button btnReportes = new Button("📄 Mis Reportes");
+        Button btnReportes = new Button(" Mis Reportes");
         btnReportes.setMaxWidth(Double.MAX_VALUE);
         btnReportes.setAlignment(Pos.BASELINE_LEFT);
         btnReportes.setStyle("-fx-background-color: transparent; -fx-text-fill: "
@@ -85,7 +85,7 @@ public class MisTicketsView {
         Region spacer = new Region();
         VBox.setVgrow(spacer, Priority.ALWAYS);
 
-        Button btnLogout = new Button("🚪 Cerrar Sesión");
+        Button btnLogout = new Button(" Cerrar Sesión");
         btnLogout.setMaxWidth(Double.MAX_VALUE);
         btnLogout.setAlignment(Pos.BASELINE_LEFT);
         btnLogout.setStyle("-fx-background-color: transparent; -fx-text-fill: #E74C3C; -fx-cursor: hand;");
@@ -98,7 +98,7 @@ public class MisTicketsView {
                 lblLogo, btnDashboard, btnTickets, btnPerfil, btnReportes, spacer, btnLogout);
         rootLayout.setLeft(sidebar);
 
-        // --- PANEL CENTRAL ---
+
         VBox centerPanel = new VBox(15);
         centerPanel.setPadding(new Insets(30));
         centerPanel.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
@@ -107,7 +107,7 @@ public class MisTicketsView {
         lblTitulo.setStyle("-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: "
                 + LoginView.COLOR_TEXTO_PRINCIPAL + ";");
 
-        // --- DATOS DEL USUARIO ---
+
         Usuario usuarioActual = UserSession.obtenerInstancia().obtenerUsuarioActual();
         String idUser = (usuarioActual != null) ? usuarioActual.getIdUsuario() : "";
 
@@ -117,7 +117,7 @@ public class MisTicketsView {
                 .collect(Collectors.toList());
         todasLasComprasUsuario = FXCollections.observableArrayList(comprasList);
 
-        // --- FILTROS (RF-010) ---
+
         HBox topBar = new HBox(10);
         topBar.setAlignment(Pos.CENTER_LEFT);
 
@@ -166,7 +166,7 @@ public class MisTicketsView {
                 spacerTop, btnExportarCSV, btnExportarPDF
         );
 
-        // --- TABLA ---
+
         tablaTickets = new TableView<>();
         tablaTickets.setStyle("-fx-background-color: " + LoginView.COLOR_TARJETA
                 + "; -fx-control-inner-background: " + LoginView.COLOR_TARJETA + ";");
@@ -213,13 +213,13 @@ public class MisTicketsView {
             setStyle("-fx-text-fill: " + LoginView.COLOR_TEXTO_SECUNDARIO + ";");
         }});
 
-        // --- BARRA DE ACCIONES (RF-006, RF-007, RF-035, RF-036, RF-037) ---
+
         HBox accionesBar = new HBox(10);
         accionesBar.setAlignment(Pos.CENTER_LEFT);
 
-        Button btnVerDetalle     = new Button("🔍 Ver detalle");
-        Button btnModificar      = new Button("✏️ Modificar");
-        Button btnCancelarCompra = new Button("❌ Cancelar");
+        Button btnVerDetalle     = new Button(" Ver detalle");
+        Button btnModificar      = new Button(" Modificar");
+        Button btnCancelarCompra = new Button(" Cancelar");
 
         btnVerDetalle.setStyle("-fx-background-color: #3498DB; -fx-text-fill: white;"
                 + "-fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 12;");
@@ -232,14 +232,14 @@ public class MisTicketsView {
         lblAccionMsg.setStyle("-fx-font-weight: bold; -fx-font-size: 12px;");
         lblAccionMsg.setWrapText(true);
 
-        // RF-037: Ver detalle / comprobante
+
         btnVerDetalle.setOnAction(e -> {
             Compra sel = tablaTickets.getSelectionModel().getSelectedItem();
             if (sel == null) { setMsg(lblAccionMsg, "Selecciona una compra de la tabla.", false); return; }
             new CompraDetalleView(stage, sel).mostrar();
         });
 
-        // RF-035: Modificar compra (solo estado Creada)
+
         btnModificar.setOnAction(e -> {
             Compra sel = tablaTickets.getSelectionModel().getSelectedItem();
             if (sel == null) { setMsg(lblAccionMsg, "Selecciona una compra.", false); return; }
@@ -250,7 +250,7 @@ public class MisTicketsView {
             new ModificarCompraView(stage, sel).mostrar();
         });
 
-        // RF-036: Cancelar compra
+
         btnCancelarCompra.setOnAction(e -> {
             Compra sel = tablaTickets.getSelectionModel().getSelectedItem();
             if (sel == null) { setMsg(lblAccionMsg, "Selecciona una compra.", false); return; }
@@ -281,7 +281,7 @@ public class MisTicketsView {
 
         accionesBar.getChildren().addAll(btnVerDetalle, btnModificar, btnCancelarCompra, lblAccionMsg);
 
-        // --- FILTRADO (RF-010) ---
+
         Runnable aplicarFiltros = () -> {
             String evtSel = cmbEventos.getValue();
             String estSel = cmbEstados.getValue();
@@ -315,7 +315,7 @@ public class MisTicketsView {
             tablaTickets.setItems(todasLasComprasUsuario);
         });
 
-        // --- EXPORTAR CSV (RF-011) ---
+
         btnExportarCSV.setOnAction(e -> {
             try (FileWriter writer = new FileWriter("Reporte_Mis_Compras.csv")) {
                 writer.append("Codigo,Evento,Recinto,Fecha Compra,Estado,Total Pagado\n");
@@ -339,7 +339,7 @@ public class MisTicketsView {
             }
         });
 
-        // --- EXPORTAR PDF (RF-011) ---
+
         btnExportarPDF.setOnAction(e -> {
             new ReportesView(stage, false).mostrar();
         });
