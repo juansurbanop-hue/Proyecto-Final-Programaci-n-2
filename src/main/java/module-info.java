@@ -1,7 +1,7 @@
 module com.proyecto {
     requires javafx.controls;
     requires javafx.fxml;
-    requires com.proyecto;
+
 
     exports com.proyecto;
     exports com.proyecto.model.compra;
