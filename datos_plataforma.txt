@@ -1,0 +1,4 @@
+USUARIO|U001|Ana García|ana@mail.com|3001234567|TARJETA|USUARIO|clave1234
+USUARIO|U002|Pedro Martínez|pedro@mail.com|3109876543|PSE|USUARIO|password21
+USUARIO|U003|Admin Sistema|admin@proyecto.com|3009999999|TARJETA|ADMIN|admin2026
+USUARIO|U004|Juan urbano|urbano@gmail.com|300915|TARJETA|USUARIO|12345678
