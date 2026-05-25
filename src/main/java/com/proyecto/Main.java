@@ -25,7 +25,7 @@ public class Main extends Application {
     public void start(Stage primaryStage) {
         primaryStage.setTitle("TicketMaster - Core de Gestión Segura");
 
-        // Inicializar datos
+
         GestorDatos gd = GestorDatos.getInstance();
         gd.cargarDatosTxt();
 
@@ -36,7 +36,7 @@ public class Main extends Application {
 
         inicializarInfraestructuraSimulada();
 
-        // Lanzar la primera vista
+
         new LoginView(primaryStage).mostrar();
     }
 

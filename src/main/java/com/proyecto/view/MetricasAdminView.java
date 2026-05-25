@@ -27,7 +27,7 @@ public class MetricasAdminView {
         BorderPane root = new BorderPane();
         root.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
 
-        // SIDEBAR
+
         VBox sidebar = new VBox(25);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + DashboardAdminView.COLOR_BARRA_LATERAL + ";");
@@ -44,7 +44,7 @@ public class MetricasAdminView {
         sidebar.getChildren().addAll(lblLogo, btnVolver);
         root.setLeft(sidebar);
 
-        // CONTENIDO
+
         ScrollPane scroll = new ScrollPane();
         scroll.setStyle("-fx-background: " + LoginView.COLOR_FONDO_MAIN + "; -fx-background-color: transparent;");
         scroll.setFitToWidth(true);
@@ -56,19 +56,19 @@ public class MetricasAdminView {
         Label lblTitulo = new Label("Panel de Métricas");
         lblTitulo.setStyle("-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: white;");
 
-        // Tarjetas KPI
+
         HBox kpis = construirKPIs();
 
-        // Gráfico de barras: Ingresos por evento
+
         BarChart<String, Number> barChart = construirBarChart();
 
-        // Gráfico de pie: Ocupación por zona
+
         PieChart pieChart = construirPieChart();
 
-        // Gráfico de líneas: Compras por día
+
         LineChart<String, Number> lineChart = construirLineChart();
 
-        // Gráficos en grilla
+
         HBox graficaFila1 = new HBox(20, barChart, pieChart);
         HBox.setHgrow(barChart, Priority.ALWAYS);
         HBox.setHgrow(pieChart, Priority.ALWAYS);
@@ -91,7 +91,7 @@ public class MetricasAdminView {
                 com.proyecto.patron.comportamental.state.compra.CompraCanceladaState).count();
         double tasaCancelacion = totalCompras > 0 ? (canceladas * 100.0 / totalCompras) : 0;
 
-        // Top evento
+
         String topEvento = compras.stream()
                 .filter(c -> c.getEvento() != null)
                 .collect(Collectors.groupingBy(c -> c.getEvento().getNombre(), Collectors.counting()))
@@ -197,7 +197,7 @@ public class MetricasAdminView {
         return chart;
     }
 
-    // -------------------------------------------------------
+
     private LineChart<String, Number> construirLineChart() {
         CategoryAxis xAxis = new CategoryAxis();
         xAxis.setLabel("Fecha");

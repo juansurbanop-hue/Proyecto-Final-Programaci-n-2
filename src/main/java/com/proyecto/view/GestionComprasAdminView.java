@@ -33,7 +33,7 @@ public class GestionComprasAdminView {
         BorderPane root = new BorderPane();
         root.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
 
-        // SIDEBAR
+
         VBox sidebar = new VBox(25);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + DashboardAdminView.COLOR_BARRA_LATERAL + ";");
@@ -50,7 +50,7 @@ public class GestionComprasAdminView {
         sidebar.getChildren().addAll(lblLogo, btnVolver);
         root.setLeft(sidebar);
 
-        // PANEL CENTRAL
+
         VBox panel = new VBox(15);
         panel.setPadding(new Insets(30));
         panel.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
@@ -58,7 +58,7 @@ public class GestionComprasAdminView {
         Label lblTitulo = new Label("Gestión de Compras");
         lblTitulo.setStyle("-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;");
 
-        // FILTROS
+
         HBox filtros = new HBox(12);
         filtros.setAlignment(Pos.CENTER_LEFT);
 
@@ -80,7 +80,7 @@ public class GestionComprasAdminView {
 
         filtros.getChildren().addAll(new Label("🔍") {{setStyle("-fx-text-fill: white;");}}, txtBuscar, cmbEstado, btnFiltrar, btnLimpiar);
 
-        // TABLA
+
         tablaCompras = new TableView<>();
         tablaCompras.setStyle("-fx-background-color: " + LoginView.COLOR_TARJETA + "; -fx-control-inner-background: " + LoginView.COLOR_TARJETA + ";");
 
@@ -124,14 +124,14 @@ public class GestionComprasAdminView {
         todasLasCompras = FXCollections.observableArrayList(compras);
         tablaCompras.setItems(todasLasCompras);
 
-        // ACCIONES
+
         HBox acciones = new HBox(12);
         acciones.setAlignment(Pos.CENTER_LEFT);
 
-        Button btnCancelar    = new Button("❌ Cancelar compra");
-        Button btnReembolsar  = new Button("💰 Registrar reembolso");
-        Button btnConfirmar   = new Button("✅ Confirmar compra");
-        Button btnReasignar   = new Button("🔄 Reasignar asiento");
+        Button btnCancelar    = new Button(" Cancelar compra");
+        Button btnReembolsar  = new Button(" Registrar reembolso");
+        Button btnConfirmar   = new Button(" Confirmar compra");
+        Button btnReasignar   = new Button(" Reasignar asiento");
 
         String btnStyle = "-fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 12;";
         btnCancelar.setStyle("-fx-background-color: #E74C3C;" + btnStyle);
@@ -180,7 +180,7 @@ public class GestionComprasAdminView {
 
         acciones.getChildren().addAll(btnCancelar, btnReembolsar, btnConfirmar, btnReasignar);
 
-        // LÓGICA FILTRADO
+
         btnFiltrar.setOnAction(e -> {
             String busq = txtBuscar.getText().trim().toLowerCase();
             String estSel = cmbEstado.getValue();
@@ -249,12 +249,12 @@ public class GestionComprasAdminView {
         dialog.showAndWait().ifPresent(result -> {
             if (result == ButtonType.OK && comboAsientos.getValue() != null) {
                 Asiento nuevo = comboAsientos.getValue();
-                // Liberar asiento anterior
+
                 var primeraEntrada = compra.getItems().get(0);
                 if (primeraEntrada.getAsiento() != null) {
                     primeraEntrada.getAsiento().cambiarEstadoAsiento(EstadoAsiento.DISPONIBLE);
                 }
-                // Asignar nuevo
+
                 nuevo.cambiarEstadoAsiento(EstadoAsiento.RESERVADO);
                 primeraEntrada.setAsiento(nuevo);
                 tablaCompras.refresh();

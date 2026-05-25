@@ -29,7 +29,7 @@ public class GestionRecintosView {
         BorderPane root = new BorderPane();
         root.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
 
-        // SIDEBAR
+
         VBox sidebar = new VBox(25);
         sidebar.setPadding(new Insets(30, 20, 20, 20));
         sidebar.setStyle("-fx-background-color: " + DashboardAdminView.COLOR_BARRA_LATERAL + ";");
@@ -46,7 +46,7 @@ public class GestionRecintosView {
         sidebar.getChildren().addAll(lblLogo, btnVolver);
         root.setLeft(sidebar);
 
-        // CONTENIDO PRINCIPAL — 3 columnas
+
         HBox contenido = new HBox(20);
         contenido.setPadding(new Insets(30));
         contenido.setStyle("-fx-background-color: " + LoginView.COLOR_FONDO_MAIN + ";");
@@ -65,9 +65,7 @@ public class GestionRecintosView {
         stage.setScene(new Scene(root, 1200, 700));
     }
 
-    // =========================================================
-    // PANEL RECINTOS
-    // =========================================================
+
     private VBox construirPanelRecintos() {
         VBox panel = new VBox(10);
         panel.setStyle("-fx-background-color: " + LoginView.COLOR_TARJETA + "; -fx-background-radius: 10;");
@@ -106,7 +104,7 @@ public class GestionRecintosView {
             if (sel != null) refrescarZonas(sel);
         });
 
-        // Formulario agregar recinto
+
         TextField txtNombre   = new TextField(); txtNombre.setPromptText("Nombre recinto");
         TextField txtDireccion = new TextField(); txtDireccion.setPromptText("Dirección");
         TextField txtCiudad   = new TextField(); txtCiudad.setPromptText("Ciudad");
@@ -156,9 +154,6 @@ public class GestionRecintosView {
         return panel;
     }
 
-    // =========================================================
-    // PANEL ZONAS
-    // =========================================================
     private VBox construirPanelZonas() {
         VBox panel = new VBox(10);
         panel.setStyle("-fx-background-color: " + LoginView.COLOR_TARJETA + "; -fx-background-radius: 10;");
@@ -248,9 +243,7 @@ public class GestionRecintosView {
         return panel;
     }
 
-    // =========================================================
-    // PANEL ASIENTOS
-    // =========================================================
+
     private VBox construirPanelAsientos() {
         VBox panel = new VBox(10);
         panel.setStyle("-fx-background-color: " + LoginView.COLOR_TARJETA + "; -fx-background-radius: 10;");
