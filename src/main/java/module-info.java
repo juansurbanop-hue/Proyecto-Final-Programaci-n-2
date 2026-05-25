@@ -1,6 +1,8 @@
 module com.proyecto {
     requires javafx.controls;
     requires javafx.fxml;
+    requires org.apache.pdfbox;
+
 
 
     exports com.proyecto;

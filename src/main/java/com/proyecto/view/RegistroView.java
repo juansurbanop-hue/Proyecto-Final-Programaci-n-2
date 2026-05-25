@@ -90,7 +90,7 @@ public class RegistroView {
         txtPass.setPromptText("Mínimo 8 caracteres");
         txtPass.setStyle(fieldStyle);
 
-        Label lblReglas = new Label("⚠️ La contraseña debe tener al menos 8 caracteres.");
+        Label lblReglas = new Label("️ La contraseña debe tener al menos 8 caracteres.");
         lblReglas.setStyle("-fx-text-fill: " + LoginView.COLOR_TEXTO_SECUNDARIO + "; -fx-font-size: 11px;");
 
         Button btnRegistrar = new Button("Completar Registro");

@@ -41,7 +41,8 @@ public class ModificarCompraView {
         Label lblInfo = new Label("Evento: " + (compra.getEvento() != null ? compra.getEvento().getNombre() : "N/A"));
         lblInfo.setStyle("-fx-text-fill: #A0A0A0;");
 
-        // Selección de zona
+
+
         Label lblZona = new Label("Cambiar zona:");
         lblZona.setStyle("-fx-text-fill: #A0A0A0; -fx-font-weight: bold;");
 
@@ -66,7 +67,7 @@ public class ModificarCompraView {
             }
         });
 
-        // Selección de asiento
+
         Label lblAsiento = new Label("Cambiar asiento:");
         lblAsiento.setStyle("-fx-text-fill: #A0A0A0; -fx-font-weight: bold;");
 
@@ -99,7 +100,7 @@ public class ModificarCompraView {
             }
         });
 
-        // Servicios adicionales
+
         Label lblAdicionales = new Label("Servicios adicionales:");
         lblAdicionales.setStyle("-fx-text-fill: #A0A0A0; -fx-font-weight: bold;");
 
@@ -114,7 +115,7 @@ public class ModificarCompraView {
         boxServicios.setPadding(new Insets(10));
         boxServicios.setStyle("-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 8;");
 
-        // Total dinámico
+
         Label lblTotal = new Label("Total estimado: $" + String.format("%,.0f", compra.getTotal()));
         lblTotal.setStyle("-fx-text-fill: " + LoginView.COLOR_HIGHLIGHT_NARANJA + "; -fx-font-size: 16px; -fx-font-weight: bold;");
 
@@ -143,7 +144,7 @@ public class ModificarCompraView {
         chkSeguro.setOnAction(e -> actualizarTotal.run());
         chkParqueadero.setOnAction(e -> actualizarTotal.run());
 
-        // Botones
+
         Button btnGuardar = new Button("Guardar cambios");
         btnGuardar.setMaxWidth(Double.MAX_VALUE);
         btnGuardar.setStyle("-fx-background-color: " + LoginView.COLOR_HIGHLIGHT_NARANJA
@@ -158,7 +159,7 @@ public class ModificarCompraView {
         lblMsg.setStyle("-fx-font-size: 12px;"); lblMsg.setWrapText(true);
 
         btnGuardar.setOnAction(e -> {
-            // Liberar asiento anterior si había
+
             if (!compra.getItems().isEmpty() && compra.getItems().get(0).getAsiento() != null) {
                 compra.getItems().get(0).getAsiento().cambiarEstadoAsiento(EstadoAsiento.DISPONIBLE);
             }
@@ -172,7 +173,7 @@ public class ModificarCompraView {
                 }
             }
 
-            // Recalcular total
+
             double base = comboZonas.getValue() != null ? comboZonas.getValue().getPrecioBase() : compra.getTotal();
             double extra = 0;
             if (chkVIP.isSelected())         extra += COSTO_VIP;
@@ -185,7 +186,7 @@ public class ModificarCompraView {
             lblMsg.setStyle("-fx-text-fill: #2ECC71;");
             lblMsg.setText("Compra modificada correctamente.");
 
-            // Volver a mis tickets tras 1 segundo
+
             new Thread(() -> {
                 try { Thread.sleep(1000); } catch (InterruptedException ex) { Thread.currentThread().interrupt(); }
                 javafx.application.Platform.runLater(() -> new MisTicketsView(stage).mostrar());
