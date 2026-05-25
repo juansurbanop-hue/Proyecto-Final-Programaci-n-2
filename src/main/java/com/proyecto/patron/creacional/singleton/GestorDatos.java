@@ -75,14 +75,6 @@ public class GestorDatos {
             System.err.println(" Fallo al leer el archivo de persistencia: " + e.getMessage());
         }
     }
-    public void actualizarUsuario(Usuario usuarioActualizado) {
-        for (int i = 0; i < usuarios.size(); i++) {
-            if (usuarios.get(i).getIdUsuario().equals(usuarioActualizado.getIdUsuario())) {
-                usuarios.set(i, usuarioActualizado);
-                return;
-            }
-        }
-    }
 
     private static Usuario getUsuario(String[] partes) {
         String id = partes[1];

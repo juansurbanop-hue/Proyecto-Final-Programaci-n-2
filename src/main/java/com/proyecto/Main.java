@@ -25,7 +25,6 @@ public class Main extends Application {
     public void start(Stage primaryStage) {
         primaryStage.setTitle("TicketMaster - Core de Gestión Segura");
 
-        // Inicializar datos
         GestorDatos gd = GestorDatos.getInstance();
         gd.cargarDatosTxt();
 
@@ -36,7 +35,6 @@ public class Main extends Application {
 
         inicializarInfraestructuraSimulada();
 
-        // Lanzar la primera vista
         new LoginView(primaryStage).mostrar();
     }
 
@@ -49,14 +47,47 @@ public class Main extends Application {
 
     private void inicializarInfraestructuraSimulada() {
         GestorDatos gd = GestorDatos.getInstance();
-        Zona zonaVIP = new Zona("Z001", "VIP", 12, 350000, new ArrayList<>(), new Tarifa());
-        for (int i = 1; i <= 12; i++) {
-            zonaVIP.getConfiguracionAsientos().add(new Asiento("Z001-A-" + String.format("%02d", i), "A", i, EstadoAsiento.DISPONIBLE, zonaVIP));
+
+        // Zona VIP Oriental - 20 asientos
+        Zona zonaVIPOriental = new Zona("Z001", "VIP Oriental", 20, 350000, new ArrayList<>(), new Tarifa());
+        for (int i = 1; i <= 20; i++) {
+            zonaVIPOriental.getConfiguracionAsientos().add(
+                new Asiento("VIP-ORI-" + String.format("%02d", i), "A", i, EstadoAsiento.DISPONIBLE, zonaVIPOriental)
+            );
         }
-        Zona zonaGeneral = new Zona("Z002", "General", 72, 80000, new ArrayList<>(), new Tarifa());
+
+        // Zona VIP Occidental - 20 asientos
+        Zona zonaVIPOccidental = new Zona("Z002", "VIP Occidental", 20, 350000, new ArrayList<>(), new Tarifa());
+        for (int i = 1; i <= 20; i++) {
+            zonaVIPOccidental.getConfiguracionAsientos().add(
+                new Asiento("VIP-OCC-" + String.format("%02d", i), "A", i, EstadoAsiento.DISPONIBLE, zonaVIPOccidental)
+            );
+        }
+
+        // Zona Palco Norte - 15 asientos
+        Zona zonaPalcoNorte = new Zona("Z003", "Palco Norte", 15, 220000, new ArrayList<>(), new Tarifa());
+        for (int i = 1; i <= 15; i++) {
+            zonaPalcoNorte.getConfiguracionAsientos().add(
+                new Asiento("PAL-NOR-" + String.format("%02d", i), "B", i, EstadoAsiento.DISPONIBLE, zonaPalcoNorte)
+            );
+        }
+
+        // Zona Palco Sur - 15 asientos
+        Zona zonaPalcoSur = new Zona("Z004", "Palco Sur", 15, 220000, new ArrayList<>(), new Tarifa());
+        for (int i = 1; i <= 15; i++) {
+            zonaPalcoSur.getConfiguracionAsientos().add(
+                new Asiento("PAL-SUR-" + String.format("%02d", i), "B", i, EstadoAsiento.DISPONIBLE, zonaPalcoSur)
+            );
+        }
+
+        // Zona General (sin asientos numerados)
+        Zona zonaGeneral = new Zona("Z005", "General", 200, 80000, new ArrayList<>(), new Tarifa());
 
         Recinto estadio = new Recinto("R001", "Estadio Centenario", "Av. Centenario #45", "Armenia", new ArrayList<>());
-        estadio.agregarZona(zonaVIP);
+        estadio.agregarZona(zonaVIPOriental);
+        estadio.agregarZona(zonaVIPOccidental);
+        estadio.agregarZona(zonaPalcoNorte);
+        estadio.agregarZona(zonaPalcoSur);
         estadio.agregarZona(zonaGeneral);
         gd.agregarRecinto(estadio);
 
