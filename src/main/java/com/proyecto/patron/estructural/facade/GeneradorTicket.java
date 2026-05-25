@@ -1,17 +1,18 @@
 package com.proyecto.patron.estructural.facade;
 
 import com.proyecto.model.compra.Compra;
-import com.proyecto.model.entrada.Entrada;
 
 public class GeneradorTicket {
-    private Compra compra;
-    private Entrada entrada;
 
     public GeneradorTicket() {}
 
     public String generarTicket(Compra c) {
-        if (c == null) return null;
-        String ticket = "TICKET-" + c.getIdCompra().substring(0, 8).toUpperCase();
+        if (c == null || c.getIdCompra() == null) return null;
+
+        String id = c.getIdCompra();
+        String sufijo = id.length() > 8 ? id.substring(0, 8) : id;
+
+        String ticket = "TICKET-" + sufijo.toUpperCase();
         System.out.println("[GeneradorTicket] Ticket generado: " + ticket);
         return ticket;
     }

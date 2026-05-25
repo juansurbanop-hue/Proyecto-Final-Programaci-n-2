@@ -18,12 +18,12 @@ public class PagoTarjetaStrategy implements IEstrategiaPago {
     @Override
     public boolean pagar(double monto) {
         if (!validarPago()) {
-            System.out.println("[TarjetaStrategy]  Tarjeta inválida.");
+            System.out.println("[TarjetaStrategy] Tarjeta inválida.");
             return false;
         }
-        System.out.printf("[TarjetaStrategy] Pago ",
-                monto, franquicia,
-                numeroTarjeta.substring(numeroTarjeta.length() - 4));
+        // Se agregaron los comodines para imprimir el monto y la tarjeta correctamente
+        System.out.printf("[TarjetaStrategy] Pago de $%.2f aprobado con tarjeta %s terminada en %s\n",
+                monto, franquicia, numeroTarjeta.substring(numeroTarjeta.length() - 4));
         return true;
     }
 

@@ -4,6 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se implementa dentro del proyecto el paquete de observer completo">
 <<<<<<< HEAD
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
@@ -24,6 +25,9 @@
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
 >>>>>>> niiki
     </list>
+=======
+    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="ajustes" />
+>>>>>>> a8d0fe97c2f3953d69e5a4414d9e3373498b6a94
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -206,7 +210,23 @@
       <option name="project" value="LOCAL" />
       <updated>1779495380138</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="ajustes">
+      <option name="closed" value="true" />
+      <created>1779657177405</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1779657177405</updated>
+    </task>
+    <task id="LOCAL-00003" summary="ajustes">
+      <option name="closed" value="true" />
+      <created>1779664148506</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1779664148506</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,6 +255,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Se implementa dentro del proyecto el paquete de observer completo" />
-    <option name="LAST_COMMIT_MESSAGE" value="Se implementa dentro del proyecto el paquete de observer completo" />
+    <MESSAGE value="ajustes" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajustes" />
   </component>
 </project>
