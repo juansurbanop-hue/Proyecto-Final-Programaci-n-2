@@ -4,34 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="Se implementa dentro del proyecto el paquete de observer completo">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/compra/Compra.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/compra/Compra.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/model/evento/Evento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraCanceladaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraCanceladaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraComfirmadaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraComfirmadaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraCreadaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraCreadaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraIncidenciaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraIncidenciaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraPagadaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraPagadaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraReembolsadaState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/CompraReembolsadaState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/IEstadoCompra.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/compra/IEstadoCompra.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoBorradoState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoBorradoState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoCanceladoState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoCanceladoState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoFinalizadoState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoFinalizadoState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoPausadoState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoPausadoState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoPublicadoState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/EventoPublicadoState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/IEstadoEvento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/comportamental/state/evento/IEstadoEvento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/CompraBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/CompraBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/Director.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/Director.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/EventoBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/EventoBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/ICompraBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/ICompraBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/IEventoBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/builder/IEventoBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConciertoFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConciertoFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConferenciaFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/ConferenciaFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/IEventoFactoy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/IEventoFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/TeatroFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/factory/TeatroFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/UserSession.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/proyecto/patron/creacional/singleton/UserSession.java" afterDir="false" />
-    </list>
+    <list default="true" id="604d5906-0bf8-4426-897d-0f1a05fec755" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,6 +24,7 @@
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SWAP_SIDES_IN_COMPARE_BRANCHES" value="true" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -61,12 +35,9 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/juansurbanop-hue/Proyecto-Final-Programacion-2.git&quot;,
-    &quot;accountId&quot;: &quot;97cd6664-40f8-4f4c-a21f-43c57fa3c8f4&quot;
+    &quot;accountId&quot;: &quot;ec2169d1-d2c1-4b29-beb9-82523760ca39&quot;
   }
 }</component>
-  <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
-  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -75,30 +46,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Urbano&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "niiki",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26199.169" />
-        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-IU-252.26199.169" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
       </set>
     </attachedChunks>
   </component>
@@ -110,20 +81,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779484997738</updated>
       <workItem from="1779484999090" duration="4175000" />
-      <workItem from="1779494831463" duration="2510000" />
-      <workItem from="1779575752576" duration="2275000" />
-      <workItem from="1779586127153" duration="6999000" />
-      <workItem from="1779595048066" duration="438000" />
     </task>
-    <task id="LOCAL-00001" summary="Se implementa dentro del proyecto el paquete de observer completo">
-      <option name="closed" value="true" />
-      <created>1779495380138</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1779495380138</updated>
-    </task>
-    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -149,10 +107,6 @@
         </entry>
       </map>
     </option>
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="Se implementa dentro del proyecto el paquete de observer completo" />
-    <option name="LAST_COMMIT_MESSAGE" value="Se implementa dentro del proyecto el paquete de observer completo" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
